@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gxmail"
+version = "1.0.0"
+description = "Military Grade Email Verification Tool - 98% Accurate OSINT Reconnaissance"
+authors = [
+    { name = "Security Researcher", email = "agusremon31@gmail.com" },
+]
+readme = "README.md"
+license = { text = "MIT" }
+keywords = ["email", "reconnaissance", "osint", "security", "verification"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+dependencies = [
+    "httpx>=0.24.0",
+    "colorama>=0.4.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/xxxx/gxmail-terminator"
+Repository = "https://github.com/xxxx/gxmail-terminator"
+Issues = "https://github.com/xxxx/gxmail-terminator/issues"
+
+[project.scripts]
+gxmail = "gxmail_terminator:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gxmail_terminator*"]
